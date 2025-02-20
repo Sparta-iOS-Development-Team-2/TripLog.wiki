@@ -1,6 +1,6 @@
 # App Description
 ### [[Home]]
-### [[contributors]]
+### [[Contributors]]
 
 # Release Note
 ### [[v 1.1.1]]
